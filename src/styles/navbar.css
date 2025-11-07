@@ -1,0 +1,97 @@
+.navbar {
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+  position:sticky;
+  right: 0;
+  left: 0;
+  top: 0;
+  z-index: 20;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-inner {
+  /* max-width: 1100px; */
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+}
+
+/* Назва (логотип) */
+.brand {
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--brand);
+  text-decoration: none;
+}
+.brand:hover {
+  text-decoration: underline;
+  text-decoration: none;
+}
+
+/* Навігація */
+.nav-links {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex: 1;
+}
+
+.nav-links a {
+  color: #334155; /* slate-700 */
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 10px;
+  border-radius: 8px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.nav-links a:hover {
+  background: #f1f5f9; /* slate-100 */
+  color: var(--brand);
+  text-decoration: none;
+}
+
+.nav-links a.active {
+  background: #eef2ff; /* indigo-50 */
+  color: var(--brand);
+  font-weight: 600;
+}
+
+/* Кнопка справа */
+.auth-btn {
+  margin-left: auto;
+}
+
+.button {
+  background: var(--brand);
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.05s ease;
+}
+
+.button:hover {
+  background: var(--brand-700);
+  text-decoration: none;
+}
+
+.button:active {
+  transform: translateY(1px);
+}
+
+.logout {
+  background: #dc2626; /* червона для Вийти */
+}
+.logout:hover {
+  background: #b91c1c;
+}
+
+.login {
+  background: var(--brand);
+}
